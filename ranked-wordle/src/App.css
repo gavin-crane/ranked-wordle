@@ -1,0 +1,29 @@
+
+
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.grid-row {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+
+}
+.grid-item {
+  box-sizing: border-box;
+  width: 62px;
+  height: 62px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  p {
+    margin: 0;
+    line-height: 1;
+    font-weight: bold;
+    font-size: xx-large;
+  }
+}
